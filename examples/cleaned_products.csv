@@ -1,0 +1,13 @@
+Handle,Title,Body (HTML),Vendor,Type,Tags,Published,Option1 Name,Option1 Value,Option2 Name,Option2 Value,Variant SKU,Variant Inventory Qty,Variant Price,Variant Compare At Price,Variant Requires Shipping,Variant Taxable,Image Src,Image Position,Status
+classic-crew-tee,Classic Crew Tee,<p>Soft <strong>100% cotton</strong> tee.</p>,Northwind Apparel,T-Shirts,"cotton, basics",TRUE,Size,S,Color,Black,TEE-BLK-S,24,19.99,24.99,TRUE,TRUE,https://cdn.shopify.com/s/files/tee-black.jpg,1,active
+classic-crew-tee,,,,,,,,M,,Black,TEE-BLK-M,31,19.99,24.99,TRUE,TRUE,,,
+classic-crew-tee,,,,,,,,L,,Black,TEE-BLK-L,12,19.99,24.99,TRUE,TRUE,,,
+canvas-tote-bag,Canvas Tote Bag,<p>Heavy canvas tote.  Holds   everything.</p>,Northwind Apparel,Bags,canvas,TRUE,Title,Default Title,,,TOTE-NAT,8,$22.00,,TRUE,FALSE,tote-natural.jpg,1,active
+merino-beanie,Merino Beanie,<p>Warm merino beanie.</p>,Northwind Apparel,Hats,winter,TRUE,Color,Charcoal,,,BEANIE-CHR,15,28.00,20.00,TRUE,TRUE,https://cdn.shopify.com/s/files/beanie.jpg,1,active
+merino-beanie,,,,,,,,Oatmeal,,,BEANIE-OAT,lots,28.00,,TRUE,TRUE,,,
+merino-beanie,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/beanie-2.jpg,2,
+leather-belt,Leather Belt,<p>Full-grain leather.</p>,Northwind Apparel,Belts,leather,FALSE,Size,32,,,BELT-32,5,45.00,,TRUE,TRUE,https://cdn.shopify.com/s/files/belt.jpg,1,draft
+leather-belt,,,,,,,,34,,,TEE-BLK-S,4,45.00,,TRUE,TRUE,,,
+leather-belt,,,,,,,,,,,BELT-36,3,45.00,,TRUE,TRUE,,,
+wool-socks,Wool Socks,<p>Cushioned hiking socks.</p>,Northwind Apparel,Socks,,maybe,,,,,SOCK-1,40,12.50,,TRUE,TRUE,https://cdn.shopify.com/s/files/socks.jpg,1,published
+classic-crew-tee,Classic Crew Tee (Navy),<p>Navy colorway.</p>,Northwind Apparel,T-Shirts,cotton,TRUE,Size,S,,,TEE-NVY-S,10,19.99,,TRUE,TRUE,,,active
